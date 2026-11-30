@@ -23,4 +23,4 @@ Each story was checked against live news sources on 30 November 2026 before it w
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-`main.ts` copies `entry.png` to the output directory and checks it against the gate limits (at most 1 MiB, at most 1024×1024 pixels).
+`main.ts` copies `entry.png` to the output directory and checks it against the gate limits (at most 1 MiB, at most 1024×1024 pixels). The image is a JPEG stored under the `.png` name, which the rules allow — the format is told apart by its first bytes.
